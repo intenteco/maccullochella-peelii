@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.23399999737739563,
+      0.44843000173568726,
+      0.767579972743988
+    ],
+    "bounds_min": [
+      -0.23399999737739563,
+      0.006000000052154064,
+      -0.4320000112056732
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 1.9212367534637451,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.2272150069475174,
+      0.1677899807691574
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 25,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 1.9212367534637451,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 13932,
+    "vertex_count": 7052,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 217024,
+    "path": "\\\\?\\C:\\github\\eco-intent\\maccullochella-peelii\\dist\\maccullochella-peelii.10d",
+    "sha256": "94c737354e4dfc1b89346c67635bbd31f0058f8fc0b4d37abe6fc5d49f5ef4c6"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 151902,
+      "camera_distance_applied": 1.9212367534637451,
+      "camera_distance_requested": 1.9212367534637451,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.2272150069475174,
+        0.1677899807691574
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "eb3f815252fcf56dffdf99abd8616347daf8871f0cbf60725f1af824787ae672",
+      "width": 2048
+    },
+    {
+      "bytes": 141744,
+      "camera_distance_applied": 1.9212367534637451,
+      "camera_distance_requested": 1.9212367534637451,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.2272150069475174,
+        0.1677899807691574
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "5e295bc27a2e63b41786f5a316eec1c703d9f152039cabe63e539c806ce0f491",
+      "width": 2048
+    },
+    {
+      "bytes": 110347,
+      "camera_distance_applied": 1.9212367534637451,
+      "camera_distance_requested": 1.9212367534637451,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.2272150069475174,
+        0.1677899807691574
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "81f335cb7f695fdbfe14756e3f865754b7028cdee25ca4c97399019352c3ce2f",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-24",
+  "slug": "maccullochella-peelii",
+  "inspected_by_generator": false
+}
